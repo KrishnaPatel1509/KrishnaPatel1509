@@ -6,7 +6,6 @@
   <!-- PROFILE BANNER -->
 <img width="2172" height="724" alt="ece_wide_banner" src="https://github.com/user-attachments/assets/fb5cfc53-fc96-46db-9da9-f5b6f5570781" />
 
- />
 
   <br />
 
