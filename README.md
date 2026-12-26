@@ -140,8 +140,7 @@ A few builds that reflect what I like exploring — digital systems, electronics
 
   <br />
 
-  <!-- ACTIVITY GRAPH -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KrishnaPatel1509&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub activity graph" />
+  
 
 </div>
 
