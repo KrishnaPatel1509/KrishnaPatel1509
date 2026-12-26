@@ -5,18 +5,16 @@
 
 <div align="center">
 
-  <a href="https://github.com/KrishnaPatel1509">
-    <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,45:172554,100:06B6D4&amp;height=190&amp;section=header&amp;text=Krishna%20Patel&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Electronics%20%26%20Communication%20Engineering%20%7C%20Nirma%20University&amp;descSize=15&amp;descAlignY=58" width="100%" alt="Krishna Patel profile banner" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:06B6D4&height=190&section=header&text=Krishna%20Patel&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Electronics%20%26%20Communication%20Engineering%20%7C%20Nirma%20University&descSize=15&descAlignY=58" width="100%" alt="Krishna Patel profile banner" />
 
   <br />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=Hardware+meets+software%3BExploring+FPGA+%26+Embedded+Systems%3BBuilding%2C+testing+%26+learning+every+day" alt="Exploring FPGA and embedded systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&height=55&lines=Hardware+meets+software%3BExploring+FPGA+%26+Embedded+Systems%3BBuilding%2C+testing+%26+learning+every+day" alt="Exploring FPGA and embedded systems" />
 
   <p>
-    <a href="https://www.linkedin.com/in/krishna-patel-0aa62028a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:krishnabpatel1509@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-    <img src="https://komarev.com/ghpvc/?username=KrishnaPatel1509&amp;style=for-the-badge&amp;color=0891b2&amp;label=PROFILE+VIEWS" alt="Profile views" />
+    <a href="https://www.linkedin.com/in/krishna-patel-0aa62028a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:krishnabpatel1509@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <img src="https://komarev.com/ghpvc/?username=KrishnaPatel1509&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
   </p>
 
   <p><i>Curiosity in the mind. Circuits on the desk. Code on the screen. ⚡</i></p>
@@ -57,11 +55,11 @@ I enjoy working where **hardware meets software** — from writing RTL and autom
 
 **Languages & HDL**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,matlab&amp;theme=dark" alt="C, C++, Python and MATLAB icons" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,matlab&theme=dark" alt="C, C++, Python and MATLAB icons" />
 
 **Platforms & Tools**
 
-<img src="https://skillicons.dev/icons?i=arduino,git,github,vscode,linux&amp;theme=dark" alt="Arduino, Git, GitHub, VS Code and Linux icons" />
+<img src="https://skillicons.dev/icons?i=arduino,git,github,vscode,linux&theme=dark" alt="Arduino, Git, GitHub, VS Code and Linux icons" />
 
 </div>
 
@@ -125,12 +123,18 @@ A few builds that reflect what I like exploring — digital systems, electronics
 ## 📊 GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KrishnaPatel1509&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;theme=tokyonight&amp;include_all_commits=true" alt="Krishna's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaPatel1509&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight" alt="Most used languages" />
+
+  <img src="https://github-readme-stats.vercel.app/api?username=KrishnaPatel1509&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Krishna's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaPatel1509&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
+
   <br />
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=KrishnaPatel1509&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" />
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KrishnaPatel1509&theme=tokyonight&hide_border=true" width="75%" alt="GitHub contribution streak" />
+
   <br />
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=KrishnaPatel1509&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub activity graph" />
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KrishnaPatel1509&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub activity graph" />
+
 </div>
 
 ---
@@ -147,6 +151,6 @@ A few builds that reflect what I like exploring — digital systems, electronics
 
 <sub>“Stay curious. Keep building. Make it work, then make it better.”</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:06B6D4,50:172554,100:0B1020&amp;height=100&amp;section=footer" width="100%" alt="Footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:172554,100:0B1020&height=100&section=footer" width="100%" alt="Footer banner" />
 
 </div>
