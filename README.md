@@ -4,7 +4,9 @@
 <div align="center">
 
   <!-- PROFILE BANNER -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:06B6D4&height=190&section=header&text=Krishna%20Patel&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Electronics%20%26%20Communication%20Engineering%20%7C%20Nirma%20University&descSize=15&descAlignY=58" width="100%" alt="Krishna Patel profile banner" />
+<img width="2172" height="724" alt="ece_wide_banner" src="https://github.com/user-attachments/assets/fb5cfc53-fc96-46db-9da9-f5b6f5570781" />
+
+ />
 
   <br />
 
@@ -129,10 +131,7 @@ A few builds that reflect what I like exploring — digital systems, electronics
 <div align="center">
 
   <!-- GITHUB STATISTICS -->
-  <img src="https://github-readme-stats.vercel.app/api?username=KrishnaPatel1509&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Krishna's GitHub statistics" />
-
-  <!-- TOP LANGUAGES -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaPatel1509&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
+  
 
   <br />
 
